@@ -202,32 +202,6 @@ A personal portfolio developed with HTML and CSS.
 
 ---
 
-<!-- ================= GITHUB ANALYTICS ================= -->
-
-# ◆ GITHUB ANALYTICS
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=LuizGarbe&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuizGarbe&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" />
-
-<br/><br/>
-
-</div>
-
-<!-- ================= ACTIVITY ================= -->
-
-# ◆ CONTRIBUTION ACTIVITY
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=LuizGarbe&theme=tokyo-night&hide_border=true&area=true"/>
-
-</div>
-
----
-
 <!-- ================= CONTACT ================= -->
 
 # ◆ CONNECT
